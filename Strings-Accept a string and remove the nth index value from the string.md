@@ -21,3 +21,11 @@ n=int(input())
 es=''
 for i in range(len(string)):
     if i!=n:
+        es+=string[i]
+print(es)
+```
+## Output
+<img width="311" height="238" alt="image" src="https://github.com/user-attachments/assets/32ff9263-fb76-49a8-953b-497d5a87bbea" />
+
+## Result
+Successfully wrote a Python program that accepts a string and removes the character at a specified index.
